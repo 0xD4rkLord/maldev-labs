@@ -15,4 +15,4 @@ Windows C++ / WinAPI learning labs. For educational purposes!
 
 - [04 - PE Reader](04-pe-reader/) - reads PE headers and section information.
 
-- [05 - DLL Loader](05-dll-loader/) - loads a DLL and calls a function through `GetProcAddress`.
+- [05 - DLL Loader](05-DLL-loader/) - loads a DLL and calls a function through `GetProcAddress`.
