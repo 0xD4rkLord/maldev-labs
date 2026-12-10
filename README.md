@@ -13,6 +13,8 @@ Windows C++ / WinAPI learning labs. For educational purposes!
 - [03 - Base64 Encoder and Decoder](03-base64-tool/)  
   Base64 encoding and decoding with the Windows Crypt32 API.
 
-- [04 - PE Reader](04-pe-reader/) - reads PE headers and section information.
+- [04 - PE Reader](04-pe-reader/)
+  Reads PE headers and section information.
 
-- [05 - DLL Loader](05-DLL-loader/) — loads a DLL and calls a function through `GetProcAddress`.
+- [05 - DLL Loader](05-DLL-loader/) 
+  Loads a DLL and calls a function through `GetProcAddress`.
