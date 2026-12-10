@@ -8,18 +8,19 @@ int main()
     HMODULE library = LoadLibraryA("user32.dll");
     if(library == nullptr)
     {
-        std::cout << "LoadLibraryA failed: " << GetLastError() << std::endl;
+        std::cout << "[-] LoadLibraryA failed: " << GetLastError() << std::endl;
         return 1;
     }
-    std::cout << "user32.dll loaded" << std::endl;
+    std::cout << "[+] user32.dll loaded" << std::endl;
 
     FARPROC address = GetProcAddress(library, "MessageBoxA");
     if(address == nullptr)
     {
-        std::cout << "GetProcAddress failed: " << GetLastError() << std::endl;
+        std::cout << "[-] GetProcAddress failed: " << GetLastError() << std::endl;
         FreeLibrary(library);
         return 1;
     }
+    std::cout << "[+] MessageBoxA is found" << std::endl;
 
     MessageBoxFunction messageBox = reinterpret_cast<MessageBoxFunction>(address);
 
