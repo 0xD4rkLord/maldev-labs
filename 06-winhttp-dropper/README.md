@@ -4,7 +4,7 @@
 
 Downloads an XOR-encrypted x64 payload over HTTP, decrypts it in memory, and executes it in a new thread.
 
-The demo uses a benign `notepad.exe` payload.
+The demo uses a `notepad.exe` payload.
 
 ## Lab setup
 
@@ -44,7 +44,7 @@ mkdir -p ~/http-dropper
 cd ~/http-dropper
 ```
 
-Generate the benign Notepad payload:
+Generate the Notepad payload:
 
 ```bash
 msfvenom -p windows/x64/exec CMD=notepad.exe EXITFUNC=thread -f raw -o notepad.bin
@@ -90,7 +90,7 @@ ip -4 addr
 
 If the payload size is different, use the exact size printed by `stat`.
 
-## Another benign payload
+## Another payload
 
 Example with `calc.exe`:
 
