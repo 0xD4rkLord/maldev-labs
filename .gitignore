@@ -1,5 +1,7 @@
-build/
 *.exe
 *.obj
 *.pdb
 *.ilk
+build/
+*.bin
+*.xor

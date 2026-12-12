@@ -18,3 +18,6 @@ Windows C++ / WinAPI learning labs. For educational purposes!
 
 - [05 - DLL Loader](05-DLL-loader/) 
   Loads a DLL and calls a function through `GetProcAddress`.
+
+  - [06 - HTTP Dropper](06-http-dropper/)
+  Downloads an XOR-encrypted payload over HTTP and executes it in memory.
